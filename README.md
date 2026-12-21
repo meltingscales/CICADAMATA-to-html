@@ -1,3 +1,10 @@
+# Drakonix Systems x CICADAMATA showcase
+
+**Live site: https://meltingscales.github.io/CICADAMATA-to-html/**
+
+Works on phones: layouts reflow to one column, the nav becomes a
+swipeable row, and tables scroll sideways.
+
 I want to create a design showcase
 that's similar to the videogame
 CICADAMATA - find screenshots of it 
