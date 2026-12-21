@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dialogues showcase</title>
+<link rel="icon" href="../assets/brand/square-iconograph.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Michroma&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/components.css">
+<script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Drakonix Systems home">
+      <img class="logo-dark" src="../assets/brand/small-banner-unimark.png" alt="Drakonix Systems">
+      <img class="logo-light" src="../assets/brand/small-banner-unimark-inverted.png" alt="Drakonix Systems">
+    </a>
+    <nav aria-label="Components">
+      <a href="../index.html">Index</a>
+      <a href="modals.html">Modals</a>
+      <a href="dialogues.html" aria-current="page">Dialogues</a>
+      <a href="cards.html">Cards</a>
+      <a href="metrics.html">Metrics</a>
+      <a href="forms.html">Forms</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="site.html">Site</a>
+    </nav>
+    <button class="theme-toggle" type="button">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <span class="label term">Exhibit 02</span>
+    <h1 style="margin-top:10px">Dialogues</h1>
+    <p>Conversation and command surfaces: radio transmissions between operatives, a terminal readout and a branching choice list.</p>
+  </div>
+
+  <section class="section">
+    <span class="label">Transmission log</span>
+    <div class="transmission" style="max-width:680px">
+      <div class="msg">
+        <div class="avatar"><img src="../assets/brand/square-iconograph.png" alt=""></div>
+        <div class="bubble"><div class="who">DRAKONIX // HANDLER</div>CICADA, you are cleared for SPHERE 03. Keep moving. The lattice collapses behind you.</div>
+      </div>
+      <div class="msg self">
+        <div class="avatar" style="background:var(--invert-bg)"><span class="pixel" style="color:var(--invert-text);font-size:12px">A2</span></div>
+        <div class="bubble"><div class="who">FAWN-A2</div>Copy. How many THREATS on approach?</div>
+      </div>
+      <div class="msg">
+        <div class="avatar"><img src="../assets/brand/square-iconograph.png" alt=""></div>
+        <div class="bubble"><div class="who">DRAKONIX // HANDLER</div>Eleven. Clear them to fill <span class="hl">ZONE TIME</span>.</div>
+      </div>
+      <div class="msg">
+        <div class="avatar crimson">??</div>
+        <div class="bubble" style="border-color:var(--signal-crimson)"><div class="who" style="color:var(--signal-crimson)">UNKNOWN :: {WONDERLAND}</div>ONE OUTLIER. THAT IS ALL IT TAKES.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Terminal prompt</span>
+    <div class="terminal" role="log" aria-label="Terminal output">
+      <div><span class="p">drakonix@cascade:~$</span> core status --sphere 03</div>
+      <div>[ 00.000 ] polling rack ............ <span class="ok">OK</span></div>
+      <div>[ 00.041 ] CORE 01 ................. <span class="ok">ONLINE</span></div>
+      <div>[ 00.043 ] CORE 02 ................. <span class="ok">ONLINE</span></div>
+      <div>[ 00.044 ] CORE 03 ................. <span class="err">LOST // 37% signal</span></div>
+      <div>[ 00.090 ] retrieval protocol ...... INITIATION SEVEN</div>
+      <div><span class="p">drakonix@cascade:~$</span> deploy fawn-a2 <span class="cursor"></span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Choice dialog</span>
+    <div class="panel crosshair" style="max-width:560px;padding:28px 20px 20px">
+      <p class="display" style="font-size:14px;margin:0 0 6px">Signal intercepted</p>
+      <p class="dim" style="margin:0 0 16px">A broadcast on an unregistered channel is asking for your designation.</p>
+      <div class="choices" role="group" aria-label="Responses">
+        <button class="choice"><span class="n">01</span>Transmit designation: FAWN-A2</button>
+        <button class="choice"><span class="n">02</span>Trace the source</button>
+        <button class="choice"><span class="n">03</span>Go dark and continue the run</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>DRAKONIX SYSTEMS // INTERFACE EXHIBIT. Interface style inspired by CICADAMATA (flowergarden). Not affiliated.</span>
+    <img class="logo-dark" src="../assets/brand/small-banner-text.png" alt="">
+    <img class="logo-light" src="../assets/brand/small-banner-text-inverted.png" alt="">
+  </div>
+</footer>
+</body>
+</html>

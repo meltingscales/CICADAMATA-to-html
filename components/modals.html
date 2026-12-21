@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modals showcase</title>
+<link rel="icon" href="../assets/brand/square-iconograph.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Michroma&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/components.css">
+<script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Drakonix Systems home">
+      <img class="logo-dark" src="../assets/brand/small-banner-unimark.png" alt="Drakonix Systems">
+      <img class="logo-light" src="../assets/brand/small-banner-unimark-inverted.png" alt="Drakonix Systems">
+    </a>
+    <nav aria-label="Components">
+      <a href="../index.html">Index</a>
+      <a href="modals.html" aria-current="page">Modals</a>
+      <a href="dialogues.html">Dialogues</a>
+      <a href="cards.html">Cards</a>
+      <a href="metrics.html">Metrics</a>
+      <a href="forms.html">Forms</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="site.html">Site</a>
+    </nav>
+    <button class="theme-toggle" type="button">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <span class="label term">Exhibit 01</span>
+    <h1 style="margin-top:10px">Modals</h1>
+    <p>Overlays that interrupt the run: confirmations, briefings and warnings. They use the native <code>&lt;dialog&gt;</code> element, so ESC and focus trapping work without extra code.</p>
+  </div>
+
+  <section class="section">
+    <span class="label">Live: open each modal</span>
+    <div class="stage">
+      <button class="btn btn-primary" data-open="m-deploy">Deploy CICADA</button>
+      <button class="btn btn-signal" data-open="m-brief">Retrieval briefing</button>
+      <button class="btn btn-danger" data-open="m-abort">Abort run</button>
+    </div>
+  </section>
+
+  <dialog class="modal" id="m-deploy" aria-labelledby="m-deploy-t">
+    <div class="modal-box cut">
+      <div class="modal-head"><span class="display" id="m-deploy-t">Confirm deployment</span><button class="x" data-close aria-label="Close">&times;</button></div>
+      <div class="modal-body">
+        <p style="margin-top:0">You are about to deploy <b>FAWN-A2</b> into <b>CASCADE // SPHERE 03</b>. Your run clock starts as soon as you drop in.</p>
+        <div class="rack" style="margin:16px 0">
+          <div class="rack-bar on"><span class="led"></span>Operative<span class="val">FAWN-A2</span></div>
+          <div class="rack-bar on"><span class="led"></span>Protocol<span class="val">INITIATION SEVEN</span></div>
+          <div class="rack-bar"><span class="led"></span>Clearance<span class="val">LV 04</span></div>
+        </div>
+        <span class="label">Par time</span>
+        <div class="mono" style="font-size:28px">01:12.000</div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" data-close>Cancel <span class="key">ESC</span></button>
+        <button class="btn btn-primary" data-close>Deploy <span class="key">ENTER</span></button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="m-brief" aria-labelledby="m-brief-t">
+    <div class="modal-box">
+      <div class="modal-stripe signal"></div>
+      <div class="modal-head"><span class="display" id="m-brief-t">CORE retrieval briefing</span><button class="x" data-close aria-label="Close">&times;</button></div>
+      <div class="modal-body">
+        <p class="pixel" style="margin-top:0;font-size:13px">[ PRIORITY :: HIGH ]</p>
+        <p>Three CORE units are lost in SPHERE 03. Get all three back before the clock runs out. Each THREAT you clear adds ZONE TIME.</p>
+        <ol class="mono" style="padding-left:20px;font-size:13px;line-height:1.9">
+          <li>Reach the upper lattice using MATA" traversal.</li>
+          <li>Neutralize sentries at grid <span class="hl">C-14</span>.</li>
+          <li>Recover CORE units 01 to 03.</li>
+        </ol>
+      </div>
+      <div class="modal-foot"><button class="btn btn-signal" data-close>Acknowledge</button></div>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="m-abort" aria-labelledby="m-abort-t">
+    <div class="modal-box">
+      <div class="modal-stripe danger"></div>
+      <div class="modal-head" style="background:var(--signal-crimson);color:#fff"><span class="display" id="m-abort-t">Abort run?</span><button class="x" data-close aria-label="Close">&times;</button></div>
+      <div class="modal-body">
+        <p style="margin-top:0">This run will not be recorded. You will lose current progress:</p>
+        <div class="meter danger" style="--n:12"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="label" style="margin:8px 0 0">7 / 12 checkpoints</p>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" data-close>Keep running</button>
+        <button class="btn btn-danger" data-close>Abort</button>
+      </div>
+    </div>
+  </dialog>
+
+  <section class="section">
+    <span class="label">Static: inline preview</span>
+    <div class="modal-box cut" style="max-width:520px">
+      <div class="modal-head"><span class="display">Incursion complete</span></div>
+      <div class="modal-body" style="display:grid;gap:14px">
+        <div class="timer">00:58<small>.214</small></div>
+        <div class="rack">
+          <div class="rack-bar on"><span class="led"></span>Threats cleared<span class="val">24 / 24</span></div>
+          <div class="rack-bar on"><span class="led"></span>CORE recovered<span class="val">3 / 3</span></div>
+          <div class="rack-bar on"><span class="led"></span>Rank<span class="val">S</span></div>
+        </div>
+      </div>
+      <div class="modal-foot"><button class="btn btn-ghost">Replay</button><button class="btn btn-primary">Next sphere</button></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>DRAKONIX SYSTEMS // INTERFACE EXHIBIT. Interface style inspired by CICADAMATA (flowergarden). Not affiliated.</span>
+    <img class="logo-dark" src="../assets/brand/small-banner-text.png" alt="">
+    <img class="logo-light" src="../assets/brand/small-banner-text-inverted.png" alt="">
+  </div>
+</footer>
+<script>
+document.querySelectorAll("[data-open]").forEach(function (b) {
+  b.addEventListener("click", function () { document.getElementById(b.dataset.open).showModal(); });
+});
+document.querySelectorAll("dialog.modal").forEach(function (d) {
+  d.addEventListener("click", function (e) { if (e.target === d || e.target.closest("[data-close]")) d.close(); });
+});
+</script>
+</body>
+</html>

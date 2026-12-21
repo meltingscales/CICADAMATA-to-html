@@ -1,0 +1,75 @@
+/* Drakonix Systems x CICADAMATA-inspired tokens.
+   Base is the Drakonix monochrome; signal colors come from the
+   CICADAMATA screenshots and are used sparingly. Dark is default
+   (matches the white-on-black brand marks). */
+
+:root {
+  --ink: #0a0a0a;
+  --paper: #f4f4f2;
+
+  --bg: #050505;
+  --surface: #111111;
+  --surface-2: #1b1b1b;
+  --line: #2e2e2e;
+  --text: #f4f4f2;
+  --text-dim: #9a9a96;
+  --text-faint: #5f5f5c;
+  --invert-bg: #f4f4f2;
+  --invert-text: #050505;
+
+  --signal-yellow: #ffe21a;
+  --signal-cobalt: #3346ff;
+  --signal-crimson: #d42a50;
+  --signal-cyan: #3fe0ff;
+
+  --accent: var(--signal-yellow);
+  --accent-ink: #050505;
+  --danger: var(--signal-crimson);
+  --info: var(--signal-cobalt);
+
+  --font-display: "Michroma", "Eurostile", "Arial Black", sans-serif;
+  --font-pixel: "Silkscreen", "Courier New", monospace;
+  --font-body: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+  --cut: 14px;           /* 45-degree corner cut */
+  --gap: 16px;
+  --rack-h: 28px;
+
+  --halftone-opacity: 0.08;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #ecece8;
+    --surface: #ffffff;
+    --surface-2: #f4f4f1;
+    --line: #cfcfca;
+    --text: #0a0a0a;
+    --text-dim: #555552;
+    --text-faint: #8d8d88;
+    --invert-bg: #0a0a0a;
+    --invert-text: #f4f4f2;
+    --accent: #0a0a0a;
+    --accent-ink: #ffe21a;
+    --halftone-opacity: 0.12;
+    color-scheme: light;
+  }
+}
+
+:root[data-theme="light"] {
+  --bg: #ecece8;
+  --surface: #ffffff;
+  --surface-2: #f4f4f1;
+  --line: #cfcfca;
+  --text: #0a0a0a;
+  --text-dim: #555552;
+  --text-faint: #8d8d88;
+  --invert-bg: #0a0a0a;
+  --invert-text: #f4f4f2;
+  --accent: #0a0a0a;
+  --accent-ink: #ffe21a;
+  --halftone-opacity: 0.12;
+  color-scheme: light;
+}

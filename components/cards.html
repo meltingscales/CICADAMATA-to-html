@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cards showcase</title>
+<link rel="icon" href="../assets/brand/square-iconograph.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Michroma&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/components.css">
+<script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Drakonix Systems home">
+      <img class="logo-dark" src="../assets/brand/small-banner-unimark.png" alt="Drakonix Systems">
+      <img class="logo-light" src="../assets/brand/small-banner-unimark-inverted.png" alt="Drakonix Systems">
+    </a>
+    <nav aria-label="Components">
+      <a href="../index.html">Index</a>
+      <a href="modals.html">Modals</a>
+      <a href="dialogues.html">Dialogues</a>
+      <a href="cards.html" aria-current="page">Cards</a>
+      <a href="metrics.html">Metrics</a>
+      <a href="forms.html">Forms</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="site.html">Site</a>
+    </nav>
+    <button class="theme-toggle" type="button">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <span class="label term">Exhibit 03</span>
+    <h1 style="margin-top:10px">Cards</h1>
+    <p>Content containers for operatives, incursions and spheres. The art blocks are drawn in CSS from the palette, with no copied game art.</p>
+  </div>
+
+  <section class="section">
+    <span class="label">Operative card</span>
+    <div class="grid">
+      <article class="card">
+        <div class="card-media" style="background:var(--signal-crimson)">
+          <span class="tag">CICADA</span>
+          <div class="pixel" style="position:absolute;right:16px;bottom:12px;color:#fff;font-size:30px">FAWN-A2</div>
+          <div class="checker" style="position:absolute;left:0;bottom:0;width:96px;height:36px;color:#fff;opacity:.9"></div>
+        </div>
+        <div class="card-body">
+          <h2 style="font-size:16px">FAWN-A2</h2>
+          <span class="label">Clearance</span>
+          <div class="meter signal" style="--n:8"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="card-foot"><span class="label">LV 04 // ACTIVE</span><a class="btn btn-primary" href="#">Profile</a></div>
+      </article>
+      <article class="card">
+        <div class="card-media" style="background:#000">
+          <span class="tag">HANDLER</span>
+          <img src="../assets/brand/square-iconograph.png" alt="" style="position:absolute;inset:0;margin:auto;width:45%;height:auto;aspect-ratio:1;object-fit:cover">
+        </div>
+        <div class="card-body">
+          <h2 style="font-size:16px">Drakonix ops</h2>
+          <p class="dim" style="margin:0">Remote overwatch. Keeps the CORE rack online from outside CASCADE.</p>
+        </div>
+        <div class="card-foot"><span class="label">UPLINK // STABLE</span><a class="btn btn-ghost" href="#">Contact</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Incursion cards</span>
+    <div class="grid">
+      <article class="card">
+        <div class="card-media art-sphere"><span class="tag">SPHERE 01</span></div>
+        <div class="card-body"><h3>Aerial lattice</h3><div class="mono dim" style="font-size:13px">BEST 00:41.207 // PAR 00:50.000</div></div>
+        <div class="card-foot"><span class="label" style="color:var(--signal-yellow)">RANK S</span><a class="btn btn-ghost" href="#">Replay</a></div>
+      </article>
+      <article class="card">
+        <div class="card-media art-yellow"><span class="tag">SPHERE 02</span></div>
+        <div class="card-body"><h3>Hazard foundry</h3><div class="mono dim" style="font-size:13px">BEST 01:09.880 // PAR 01:05.000</div></div>
+        <div class="card-foot"><span class="label">RANK B</span><a class="btn btn-ghost" href="#">Replay</a></div>
+      </article>
+      <article class="card" aria-disabled="true">
+        <div class="card-media art-checker" style="opacity:.5"><span class="tag">SPHERE 03</span></div>
+        <div class="card-body"><h3>[ LOCKED ]</h3><div class="mono dim" style="font-size:13px">REQUIRES CLEARANCE LV 05</div></div>
+        <div class="card-foot"><span class="label">█████</span><button class="btn btn-ghost" disabled style="opacity:.5">Locked</button></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Exhibit caption card</span>
+    <div class="card">
+      <div class="card-media art-checker" style="aspect-ratio:21/9"></div>
+      <div class="exhibit">
+        <div class="ex-mark">DRAKONIX"</div>
+        <div class="ex-text"><strong>EXHIBIT C</strong>CICADA FAWN-A2 engaging a THREAT<br>while mid-air during a deployment<br>in SPHERE 03.</div>
+        <div class="ex-code" aria-hidden="true"></div>
+        <div class="ex-icon"><img src="../assets/brand/square-iconograph.png" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>DRAKONIX SYSTEMS // INTERFACE EXHIBIT. Interface style inspired by CICADAMATA (flowergarden). Not affiliated.</span>
+    <img class="logo-dark" src="../assets/brand/small-banner-text.png" alt="">
+    <img class="logo-light" src="../assets/brand/small-banner-text-inverted.png" alt="">
+  </div>
+</footer>
+</body>
+</html>

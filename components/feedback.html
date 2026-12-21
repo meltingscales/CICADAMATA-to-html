@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback showcase</title>
+<link rel="icon" href="../assets/brand/square-iconograph.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Michroma&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/components.css">
+<script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Drakonix Systems home">
+      <img class="logo-dark" src="../assets/brand/small-banner-unimark.png" alt="Drakonix Systems">
+      <img class="logo-light" src="../assets/brand/small-banner-unimark-inverted.png" alt="Drakonix Systems">
+    </a>
+    <nav aria-label="Components">
+      <a href="../index.html">Index</a>
+      <a href="modals.html">Modals</a>
+      <a href="dialogues.html">Dialogues</a>
+      <a href="cards.html">Cards</a>
+      <a href="metrics.html">Metrics</a>
+      <a href="forms.html">Forms</a>
+      <a href="feedback.html" aria-current="page">Feedback</a>
+      <a href="site.html">Site</a>
+    </nav>
+    <button class="theme-toggle" type="button">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <span class="label term">Exhibit 06</span>
+    <h1 style="margin-top:10px">Feedback</h1>
+    <p>System responses: toasts, loading states, empty states and errors. The loader animates the Drakonix rack bars.</p>
+  </div>
+
+  <section class="section">
+    <span class="label">Toasts</span>
+    <div style="display:grid;gap:10px;max-width:440px" id="toasts">
+      <div class="toast signal" role="status"><span class="bar"></span><div class="body"><b>ZONE TIME</b>Threat cleared. +2.0s added.</div><button aria-label="Dismiss">&times;</button></div>
+      <div class="toast info" role="status"><span class="bar"></span><div class="body"><b>UPLINK</b>Record synced with global board.</div><button aria-label="Dismiss">&times;</button></div>
+      <div class="toast danger" role="alert"><span class="bar"></span><div class="body"><b>THREAT</b>Integrity critical. Find cover.</div><button aria-label="Dismiss">&times;</button></div>
+      <div class="toast" role="status"><span class="bar"></span><div class="body"><b>SYSTEM</b>Checkpoint 07 saved.</div><button aria-label="Dismiss">&times;</button></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Loading / empty / error</span>
+    <div class="grid">
+      <div class="panel loader" role="status" aria-label="Loading">
+        <div class="rack">
+          <div class="rack-bar on"><span class="led"></span></div>
+          <div class="rack-bar on"><span class="led"></span></div>
+          <div class="rack-bar on"><span class="led"></span></div>
+          <div class="rack-bar on"><span class="led"></span></div>
+        </div>
+        <span class="label">Mounting CORE rack...</span>
+      </div>
+      <div class="empty">
+        <img class="logo-dark" src="../assets/brand/square-iconograph.png" alt="">
+        <img class="logo-light" src="../assets/brand/square-iconograph-inverted.png" alt="">
+        <h3>No records yet</h3>
+        <p class="dim" style="margin:0">Finish a run to post your first time.</p>
+        <a class="btn btn-primary" href="#">Deploy</a>
+      </div>
+      <div class="panel" style="padding:0" role="alert">
+        <div class="modal-stripe danger"></div>
+        <div style="padding:20px;display:grid;gap:10px">
+          <span class="label" style="color:var(--signal-crimson)">ERR :: 0x37 // SIGNAL LOST</span>
+          <h3>CORE 03 unreachable</h3>
+          <p class="dim" style="margin:0">The retrieval channel dropped. The handler is trying to reconnect.</p>
+          <div><button class="btn btn-danger">Retry</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Inline status</span>
+    <div class="stage">
+      <span class="label" style="display:inline-flex;gap:8px;align-items:center"><i style="width:10px;height:10px;background:var(--signal-cyan)"></i>Online</span>
+      <span class="label" style="display:inline-flex;gap:8px;align-items:center"><i style="width:10px;height:10px;background:var(--signal-yellow)"></i>Zone time</span>
+      <span class="label" style="display:inline-flex;gap:8px;align-items:center"><i style="width:10px;height:10px;background:var(--signal-crimson)"></i>Threat</span>
+      <span class="label" style="display:inline-flex;gap:8px;align-items:center"><i style="width:10px;height:10px;border:2px solid var(--text-dim)"></i>Idle</span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>DRAKONIX SYSTEMS // INTERFACE EXHIBIT. Interface style inspired by CICADAMATA (flowergarden). Not affiliated.</span>
+    <img class="logo-dark" src="../assets/brand/small-banner-text.png" alt="">
+    <img class="logo-light" src="../assets/brand/small-banner-text-inverted.png" alt="">
+  </div>
+</footer>
+<script>
+document.querySelectorAll("#toasts .toast button").forEach(function (b) {
+  b.addEventListener("click", function () { b.closest(".toast").remove(); });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metrics showcase</title>
+<link rel="icon" href="../assets/brand/square-iconograph.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Michroma&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/components.css">
+<script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Drakonix Systems home">
+      <img class="logo-dark" src="../assets/brand/small-banner-unimark.png" alt="Drakonix Systems">
+      <img class="logo-light" src="../assets/brand/small-banner-unimark-inverted.png" alt="Drakonix Systems">
+    </a>
+    <nav aria-label="Components">
+      <a href="../index.html">Index</a>
+      <a href="modals.html">Modals</a>
+      <a href="dialogues.html">Dialogues</a>
+      <a href="cards.html">Cards</a>
+      <a href="metrics.html" aria-current="page">Metrics</a>
+      <a href="forms.html">Forms</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="site.html">Site</a>
+    </nav>
+    <button class="theme-toggle" type="button">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <span class="label term">Exhibit 04</span>
+    <h1 style="margin-top:10px">Metrics</h1>
+    <p>Numbers for the run: a live timer, KPI tiles, rack-bar meters and a global leaderboard.</p>
+  </div>
+
+  <section class="section">
+    <span class="label">Run timer</span>
+    <div class="panel crosshair" style="padding:28px 20px">
+      <span class="label">SPHERE 03 // CURRENT RUN</span>
+      <div class="timer" id="timer" aria-live="off">00:00<small>.000</small></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+        <button class="btn btn-primary" id="t-start">Start</button>
+        <button class="btn btn-ghost" id="t-reset">Reset</button>
+        <span class="label" style="align-self:center">PAR 01:12.000</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">KPI row</span>
+    <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))">
+      <div class="stat"><span class="label">Runs today</span><span class="num">1,284</span><span class="delta up">+12.4% vs yesterday</span></div>
+      <div class="stat"><span class="label">Median clear</span><span class="num">01:04.6</span><span class="delta up">-2.1s</span></div>
+      <div class="stat"><span class="label">Threats cleared</span><span class="num">48.2K</span><span class="delta up">+3.0%</span></div>
+      <div class="stat"><span class="label">Aborted runs</span><span class="num">7.9%</span><span class="delta down">+0.8 pts</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Rack meters</span>
+    <div class="grid">
+      <div class="panel" style="padding:18px;display:grid;gap:14px">
+        <div><div style="display:flex;justify-content:space-between"><span class="label">ZONE TIME</span><span class="mono">72%</span></div><div class="meter signal" style="--n:10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div>
+        <div><div style="display:flex;justify-content:space-between"><span class="label">Integrity</span><span class="mono">90%</span></div><div class="meter " style="--n:10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+        <div><div style="display:flex;justify-content:space-between"><span class="label">Threat load</span><span class="mono">30%</span></div><div class="meter danger" style="--n:10"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+      <div class="panel" style="padding:18px">
+        <span class="label">Clearance level</span>
+        <div style="display:flex;align-items:baseline;gap:10px;margin:8px 0 12px"><span class="display" style="font-size:44px">04</span><span class="dim mono">/ 07</span></div>
+        <div class="meter " style="--n:7"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+        <p class="label" style="margin:10px 0 0">1,920 XP TO LV 05</p>
+      </div>
+      <div class="panel" style="padding:18px">
+        <span class="label">CORE rack</span>
+        <div class="rack" style="margin-top:10px">
+          <div class="rack-bar on"><span class="led"></span>CORE 01<span class="val">100%</span></div>
+          <div class="rack-bar on"><span class="led"></span>CORE 02<span class="val">100%</span></div>
+          <div class="rack-bar warn"><span class="led"></span>CORE 03<span class="val">37%</span></div>
+          <div class="rack-bar"><span class="led"></span>CORE 04<span class="val">--</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Global records // SPHERE 01</span>
+    <div class="panel table-scroll">
+      <table class="board">
+        <thead><tr><th>#</th><th>Operative</th><th>Region</th><th class="r">Time</th><th class="r">Δ best</th></tr></thead>
+        <tbody>
+          <tr><td>01</td><td>VESPER-K</td><td>EU</td><td class="r">00:38.902</td><td class="r">--</td></tr>
+          <tr><td>02</td><td>OUTLIER</td><td>NA</td><td class="r">00:39.117</td><td class="r">+0.215</td></tr>
+          <tr><td>03</td><td>MOTH-9</td><td>JP</td><td class="r">00:40.004</td><td class="r">+1.102</td></tr>
+          <tr class="me"><td>04</td><td>FAWN-A2 (you)</td><td>NA</td><td class="r">00:41.207</td><td class="r">+2.305</td></tr>
+          <tr><td>05</td><td>LARK-03</td><td>KR</td><td class="r">00:41.550</td><td class="r">+2.648</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>DRAKONIX SYSTEMS // INTERFACE EXHIBIT. Interface style inspired by CICADAMATA (flowergarden). Not affiliated.</span>
+    <img class="logo-dark" src="../assets/brand/small-banner-text.png" alt="">
+    <img class="logo-light" src="../assets/brand/small-banner-text-inverted.png" alt="">
+  </div>
+</footer>
+<script>
+(function () {
+  var el = document.getElementById("timer"), start = 0, acc = 0, raf = 0;
+  function fmt(ms) {
+    var m = Math.floor(ms / 60000), s = Math.floor(ms / 1000) % 60, r = Math.floor(ms % 1000);
+    return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0") + "<small>." + String(r).padStart(3, "0") + "</small>";
+  }
+  function tick() { el.innerHTML = fmt(acc + performance.now() - start); raf = requestAnimationFrame(tick); }
+  var btn = document.getElementById("t-start");
+  btn.addEventListener("click", function () {
+    if (raf) { cancelAnimationFrame(raf); raf = 0; acc += performance.now() - start; btn.textContent = "Start"; }
+    else { start = performance.now(); tick(); btn.textContent = "Pause"; }
+  });
+  document.getElementById("t-reset").addEventListener("click", function () {
+    cancelAnimationFrame(raf); raf = 0; acc = 0; btn.textContent = "Start"; el.innerHTML = fmt(0);
+  });
+})();
+</script>
+</body>
+</html>

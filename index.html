@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drakonix Systems showcase</title>
+<meta name="description" content="UI component showcase: Drakonix Systems branding with a CICADAMATA-inspired interface language.">
+<link rel="icon" href="assets/brand/square-iconograph.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Michroma&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<script src="js/theme.js"></script>
+<style>
+  .hero-plate { margin: 0 -16px; }
+  .hero-plate img { width: 100%; aspect-ratio: 4096 / 768; object-fit: cover; }
+  .index-card { text-decoration: none; transition: border-color .15s; }
+  .index-card:hover { border-color: var(--text); }
+  .index-card .card-media { aspect-ratio: 16 / 7; display: grid; place-items: center; }
+  .index-card h2 { font-size: 16px; }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+  .swatch { border: 1px solid var(--line); }
+  .swatch div { height: 64px; }
+  .swatch p { margin: 0; padding: 8px; font: 11px/1.4 var(--font-mono); }
+  .type-row { display: grid; gap: 4px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Drakonix Systems home">
+      <img class="logo-dark" src="assets/brand/small-banner-unimark.png" alt="Drakonix Systems">
+      <img class="logo-light" src="assets/brand/small-banner-unimark-inverted.png" alt="Drakonix Systems">
+    </a>
+    <nav aria-label="Components">
+      <a href="index.html" aria-current="page">Index</a>
+      <a href="components/modals.html">Modals</a>
+      <a href="components/dialogues.html">Dialogues</a>
+      <a href="components/cards.html">Cards</a>
+      <a href="components/metrics.html">Metrics</a>
+      <a href="components/forms.html">Forms</a>
+      <a href="components/feedback.html">Feedback</a>
+      <a href="components/site.html">Site</a>
+    </nav>
+    <button class="theme-toggle" type="button">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero-plate">
+    <img class="logo-dark" src="assets/brand/banner-unimark.png" alt="Drakonix Systems">
+    <img class="logo-light" src="assets/brand/banner-unimark-inverted.png" alt="Drakonix Systems">
+  </div>
+
+  <div class="page-head">
+    <span class="label term">Interface exhibit // build 0.1</span>
+    <h1 style="margin-top:10px">Design showcase</h1>
+    <p>Drakonix Systems' black-and-white brand, using the interface style of the game CICADAMATA: caption bars, a halftone grain, all-caps labels and a few bright signal colors. Every component works in light and dark themes and at phone width.</p>
+  </div>
+
+  <section class="section">
+    <div class="exhibit">
+      <div class="ex-mark">DRAKONIX"</div>
+      <div class="ex-text"><strong>EXHIBIT A</strong>Index of interface components.<br>Every sample is built from the same tokens.<br>Arranged for ideal operator traversal.</div>
+      <div class="ex-code" aria-hidden="true"></div>
+      <div class="ex-icon"><img src="assets/brand/square-iconograph.png" alt=""></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Components</span>
+    <div class="grid">
+      <a class="card index-card" href="components/modals.html">
+        <div class="card-media art-yellow"><span class="tag">01</span></div>
+        <div class="card-body"><h2>Modals</h2><p class="dim" style="margin:0">Deployment confirm, retrieval briefing, abort run.</p></div>
+      </a>
+      <a class="card index-card" href="components/dialogues.html">
+        <div class="card-media" style="background:#000"><span class="tag">02</span></div>
+        <div class="card-body"><h2>Dialogues</h2><p class="dim" style="margin:0">Transmission log, terminal prompt, choice dialog.</p></div>
+      </a>
+      <a class="card index-card" href="components/cards.html">
+        <div class="card-media art-sphere"><span class="tag">03</span></div>
+        <div class="card-body"><h2>Cards</h2><p class="dim" style="margin:0">Operative, incursion and sphere cards.</p></div>
+      </a>
+      <a class="card index-card" href="components/metrics.html">
+        <div class="card-media art-checker"><span class="tag">04</span></div>
+        <div class="card-body"><h2>Metrics</h2><p class="dim" style="margin:0">Run timer, rack meters, clearance, leaderboard.</p></div>
+      </a>
+      <a class="card index-card" href="components/forms.html">
+        <div class="card-media art-crimson"><span class="tag">05</span></div>
+        <div class="card-body"><h2>Forms</h2><p class="dim" style="margin:0">Terminal login, settings toggles, sliders.</p></div>
+      </a>
+      <a class="card index-card" href="components/site.html">
+        <div class="card-media" style="background:#000;color:var(--signal-yellow);font:13px/1.6 var(--font-mono);padding:16px;place-items:start"><span>/home/henrypost/<br>&nbsp;~/blog<br>&nbsp;~/projects</span></div>
+        <div class="card-body"><h2>Site templates</h2><p class="dim" style="margin:0">drakonix.systems nav tree, blog index, post, projects.</p></div>
+      </a>
+      <a class="card index-card" href="components/feedback.html">
+        <div class="card-media" style="background:repeating-conic-gradient(var(--signal-cobalt) 0 25%, var(--surface-2) 0 50%) 0 0 / 24px 24px"><span class="tag">06</span></div>
+        <div class="card-body"><h2>Feedback</h2><p class="dim" style="margin:0">Toasts, loaders, empty and error states.</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Color</span>
+    <div class="swatches">
+      <div class="swatch"><div style="background:#050505"></div><p>INK<br>#050505</p></div>
+      <div class="swatch"><div style="background:#f4f4f2"></div><p>PAPER<br>#F4F4F2</p></div>
+      <div class="swatch"><div style="background:var(--signal-yellow)"></div><p>SIGNAL / ZONE TIME<br>#FFE21A</p></div>
+      <div class="swatch"><div style="background:var(--signal-cobalt)"></div><p>COBALT / INFO<br>#3346FF</p></div>
+      <div class="swatch"><div style="background:var(--signal-crimson)"></div><p>CRIMSON / THREAT<br>#D42A50</p></div>
+      <div class="swatch"><div style="background:var(--signal-cyan)"></div><p>CYAN / OK<br>#3FE0FF</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Type</span>
+    <div class="type-row"><span class="label">Display / Michroma</span><span class="display" style="font-size:28px">Initiation seven</span></div>
+    <div class="type-row"><span class="label">Pixel / Silkscreen</span><span class="pixel" style="font-size:26px">CORE RETRIEVAL</span></div>
+    <div class="type-row"><span class="label">Mono / JetBrains Mono</span><span class="mono" style="font-size:22px">00:41.207 :: SPHERE 03</span></div>
+    <div class="type-row"><span class="label">Body / Inter Tight</span><span>Multiple THREATS are present in the frame. Elements placed for ideal traversal.</span></div>
+  </section>
+
+  <section class="section">
+    <span class="label">Primitive: rack bar</span>
+    <div class="rack" style="max-width:420px">
+      <div class="rack-bar on"><span class="led"></span>CORE 01<span class="val">ONLINE</span></div>
+      <div class="rack-bar on"><span class="led"></span>CORE 02<span class="val">ONLINE</span></div>
+      <div class="rack-bar warn"><span class="led"></span>CORE 03<span class="val">THREAT</span></div>
+      <div class="rack-bar"><span class="led"></span>CORE 04<span class="val">IDLE</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>DRAKONIX SYSTEMS // INTERFACE EXHIBIT. Interface style inspired by CICADAMATA (flowergarden). Not affiliated.</span>
+    <img class="logo-dark" src="assets/brand/small-banner-text.png" alt="">
+    <img class="logo-light" src="assets/brand/small-banner-text-inverted.png" alt="">
+  </div>
+</footer>
+</body>
+</html>

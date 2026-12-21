@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forms showcase</title>
+<link rel="icon" href="../assets/brand/square-iconograph.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Michroma&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/components.css">
+<script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Drakonix Systems home">
+      <img class="logo-dark" src="../assets/brand/small-banner-unimark.png" alt="Drakonix Systems">
+      <img class="logo-light" src="../assets/brand/small-banner-unimark-inverted.png" alt="Drakonix Systems">
+    </a>
+    <nav aria-label="Components">
+      <a href="../index.html">Index</a>
+      <a href="modals.html">Modals</a>
+      <a href="dialogues.html">Dialogues</a>
+      <a href="cards.html">Cards</a>
+      <a href="metrics.html">Metrics</a>
+      <a href="forms.html" aria-current="page">Forms</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="site.html">Site</a>
+    </nav>
+    <button class="theme-toggle" type="button">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <span class="label term">Exhibit 05</span>
+    <h1 style="margin-top:10px">Forms</h1>
+    <p>Inputs styled like a terminal: login, settings toggles and sliders. The native controls underneath keep them accessible.</p>
+  </div>
+
+  <section class="section">
+    <span class="label">Terminal login</span>
+    <form class="panel cut" style="max-width:420px;padding:0" onsubmit="return false">
+      <div class="modal-head"><span class="display" style="font-size:13px">Operator access</span></div>
+      <div style="padding:20px;display:grid;gap:16px">
+        <div class="field"><label class="label" for="f-id">Designation</label><input class="input" id="f-id" placeholder="FAWN-A2" autocomplete="username"></div>
+        <div class="field"><label class="label" for="f-key">Access key</label><input class="input" id="f-key" type="password" placeholder="••••••••" autocomplete="current-password"></div>
+        <button class="btn btn-primary" type="submit" style="justify-content:center">Authenticate</button>
+        <p class="label" style="margin:0">Demo only. Nothing is sent.</p>
+      </div>
+    </form>
+  </section>
+
+  <section class="section">
+    <span class="label">Settings</span>
+    <div class="panel" style="max-width:560px;padding:4px 20px 16px">
+      <div class="toggle"><div><div>Halftone overlay</div><div class="label">CRT grain over the interface</div></div><label class="switch"><input type="checkbox" id="s-grain" checked aria-label="Halftone overlay"><span></span></label></div>
+      <div class="toggle"><div><div>Show ghost run</div><div class="label">Replay your personal best</div></div><label class="switch"><input type="checkbox" checked aria-label="Show ghost run"><span></span></label></div>
+      <div class="toggle"><div><div>Broadcast records</div><div class="label">Share times with other CICADAS</div></div><label class="switch"><input type="checkbox" aria-label="Broadcast records"><span></span></label></div>
+      <div class="field" style="padding-top:16px">
+        <div style="display:flex;justify-content:space-between"><label class="label" for="s-fov">Field of view</label><output class="mono" id="s-fov-o" for="s-fov">110</output></div>
+        <input class="slider" type="range" id="s-fov" min="70" max="130" value="110">
+      </div>
+      <div class="field" style="padding-top:16px">
+        <div style="display:flex;justify-content:space-between"><label class="label" for="s-sens">Sensitivity</label><output class="mono" id="s-sens-o" for="s-sens">2.4</output></div>
+        <input class="slider" type="range" id="s-sens" min="0.1" max="10" step="0.1" value="2.4">
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="label">Segmented select</span>
+    <div role="radiogroup" aria-label="Sphere" style="display:flex;flex-wrap:wrap;gap:4px">
+      <label class="btn btn-primary"><input type="radio" name="sp" checked style="accent-color:currentColor">SPHERE 01</label>
+      <label class="btn"><input type="radio" name="sp" style="accent-color:currentColor">SPHERE 02</label>
+      <label class="btn"><input type="radio" name="sp" style="accent-color:currentColor">SPHERE 03</label>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>DRAKONIX SYSTEMS // INTERFACE EXHIBIT. Interface style inspired by CICADAMATA (flowergarden). Not affiliated.</span>
+    <img class="logo-dark" src="../assets/brand/small-banner-text.png" alt="">
+    <img class="logo-light" src="../assets/brand/small-banner-text-inverted.png" alt="">
+  </div>
+</footer>
+<script>
+[["s-fov","s-fov-o"],["s-sens","s-sens-o"]].forEach(function (p) {
+  var i = document.getElementById(p[0]), o = document.getElementById(p[1]);
+  i.addEventListener("input", function () { o.textContent = i.value; });
+});
+document.getElementById("s-grain").addEventListener("change", function (e) {
+  document.documentElement.style.setProperty("--halftone-opacity", e.target.checked ? "" : "0");
+});
+document.querySelectorAll('[role=radiogroup] input').forEach(function (r) {
+  r.addEventListener("change", function () {
+    document.querySelectorAll('[role=radiogroup] label').forEach(function (l) {
+      l.classList.toggle("btn-primary", l.contains(document.querySelector('[role=radiogroup] input:checked')));
+    });
+  });
+});
+</script>
+</body>
+</html>
